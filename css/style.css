@@ -108,3 +108,12 @@ blockquote footer{color:var(--white);font-weight:700;font-size:.9rem}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+@media (max-width:820px){
+  .hero{min-height:80svh}
+  .hero-media{
+    background:
+      linear-gradient(180deg,rgba(10,10,10,.8) 10%,rgba(10,10,10,.3) 55%,rgba(10,10,10,.9)),
+      url("../images/hero.jpg") 70% center/cover no-repeat,
+      radial-gradient(circle at 75% 40%,rgba(255,20,147,.55),transparent 55%),var(--dark);
+  }
+}
