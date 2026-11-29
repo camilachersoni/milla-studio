@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Milla Studio | Nail Designer em São Paulo</title>
+  <meta name="description" content="Milla Studio: nail design na Vila Itaim Paulista, São Paulo. Agende pelo WhatsApp.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#inicio" class="logo">Milla Studio</a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato" class="btn btn-sm">Agendar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-media" role="img" aria-label="Foto de destaque do Milla Studio"></div>
+      <div class="hero-content">
+        <h1>Unhas que brilham<br>como você.</h1>
+        <p>Nail design na Vila Itaim Paulista, São Paulo.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn" data-whatsapp>Agendar pelo WhatsApp</a>
+          <a href="#galeria" class="btn btn-ghost">Ver trabalhos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section reveal">
+      <div class="container narrow">
+        <h2>Sobre o Milla Studio</h2>
+        
+        <p>O Milla Studio é um estúdio de nail design na Vila Itaim Paulista, zona leste de São Paulo. Aqui cada trabalho é pensado para combinar com a pessoa que vai usá-lo.</p>
+        <p class="placeholder">O Milla Studio nasceu do amor pela beleza, pela criatividade e pelo cuidado com cada detalhe. Mais do que transformar unhas, nosso propósito é proporcionar momentos de autoestima, confiança e valorização da beleza individual.
+
+Cada atendimento é realizado com dedicação, atenção e carinho, respeitando o estilo e a personalidade de cada cliente. Acreditamos que unhas bonitas vão além da estética: são uma forma de expressão e um detalhe especial que faz toda a diferença.
+
+</p>
+      </div>
+    </section>
+
+    <section id="servicos" class="section alt reveal">
+      <div class="container">
+        <h2>Serviços</h2>
+       
+        <div class="grid">
+          <article class="card"><h3>Esmaltação em gel</h3><p>Cor e brilho de longa duração.</p><span class="price">Valor sob consulta</span></article>
+          <article class="card"><h3>Alongamento</h3><p>Formato e comprimento do seu jeito.</p><span class="price">Valor sob consulta</span></article>
+          <article class="card"><h3>Nail art</h3><p>Desenhos, pedrarias e acabamentos.</p><span class="price">Valor sob consulta</span></article>
+          <article class="card"><h3>Manutenção</h3><p>Renovação para manter as unhas impecáveis.</p><span class="price">Valor sob consulta</span></article>
+          <article class="card"><h3>Manicure e pedicure</h3><p>Cuidado completo para mãos e pés.</p><span class="price">Valor sob consulta</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section reveal">
+      <div class="container">
+        <h2>Galeria de trabalhos</h2>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <section id="diferenciais" class="section alt reveal">
+      <div class="container">
+        <h2>Diferenciais do estúdio</h2>
+        <!-- EDITAR: troque pelos diferenciais reais -->
+        <div class="grid">
+          <article class="card"><h3> Atendimento Personalizado</h3><p class="placeholder">Cada cliente é única! Oferecemos um atendimento atencioso, respeitando seu estilo, suas preferências e sua personalidade.</p></article>
+          <article class="card"><h3>Qualidade em Cada Detalhe</h3><p class="placeholder">Priorizamos o cuidado, a higiene e o capricho em cada procedimento, buscando resultados impecáveis e duradouros.</p></article>
+          <article class="card"><h3>Criatividade e Exclusividade</h3><p class="placeholder">Cada unha é uma oportunidade de expressar personalidade. Criamos combinações e designs que valorizam seu estilo e sua beleza.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="section reveal">
+      <div class="container">
+        <h2>Depoimentos</h2>
+       
+        <div class="grid">
+          <blockquote class="card"><p class="placeholder">Amei ,mto caprichosa talentosa, deixou minhas unhas lindas,ganhou uma cliente fixa,e indicarei de olhos fechados perfeita</p><footer>Kelly Abrantes</footer></blockquote>
+          <blockquote class="card"><p class="placeholder">Ela arrasa nas unhas, amei seu trabalho Milla</p><footer>Jocielly Rodrigues</footer></blockquote>
+          <blockquote class="card"><p class="placeholder">Super recomendo maravilhosa atenciosa hiper profissional amo o trabalho dela .</p><footer>Priscila Marangoni</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section alt reveal">
+      <div class="container narrow">
+        <h2>Agende seu horário</h2>
+        <p>Preencha e envie: a conversa abre no WhatsApp já com as informações.</p>
+        <form id="booking" class="form">
+          <label>Seu nome<input type="text" name="nome" required autocomplete="name"></label>
+          <label>Serviço desejado
+            <select name="servico">
+              <option>Esmaltação em gel</option><option>Alongamento</option><option>Nail art</option>
+              <option>Manutenção</option><option>Manicure e pedicure</option><option>Ainda não sei</option>
+            </select>
+          </label>
+          <label>Dia ou período preferido<input type="text" name="quando" placeholder="Ex.: sábado de manhã"></label>
+          <button type="submit" class="btn">Enviar pelo WhatsApp</button>
+        </form>
+        <p class="small">Ou chame direto: <a href="#" data-whatsapp class="link">WhatsApp (11) 95479-3997</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="logo">Milla Studio</strong>
+        <p>Nail designer<br>Rua Salinas de Mossoró,354,Vila Itaim</p>
+       
+      </div>
+      <div>
+        <a href="https://instagram.com/milla.nailart" target="_blank" rel="noopener" class="link">Instagram @milla.nailart</a><br>
+        <a href="#" data-whatsapp class="link">WhatsApp (11) 95479-3997</a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> Milla Studio. Todos os direitos reservados.</p>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+    <button class="modal-close" aria-label="Fechar">×</button>
+    <button class="modal-nav prev" aria-label="Foto anterior">‹</button>
+    <div class="modal-body" id="modal-body"></div>
+    <button class="modal-nav next" aria-label="Próxima foto">›</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
